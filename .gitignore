@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local research and trading records
+private/
+strategies/
+accounts/
+data/
+*.pem
+*.key
+.env*
+*.csv
+*.jsonl
